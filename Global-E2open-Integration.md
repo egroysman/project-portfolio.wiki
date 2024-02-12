@@ -29,13 +29,6 @@ The integration of e2open with our SAP and Bann ERPs marked a significant milest
 
 This project was a testament to the power of innovative technology in transforming traditional supply chain operations. It highlighted the importance of collaboration, detailed planning, and iterative development in achieving a successful integration. While challenges were inevitable, they were met with a proactive and solution-oriented approach, leading to significant improvements in our procurement process.
 
-### Visuals and Documentation
-
-(Here, you would include links to wireframes, user flow diagrams, and screenshots of the integration in action, along with any GitHub repositories containing related code, documentation, and resources.)
-
-### Conclusion
-Certainly, here's a condensed version of the conclusion with a focus on lessons learned:
-
 ### Conclusion and Lessons Learned
 
 The Global E2open Integration project was a pivotal achievement that extended beyond meeting its initial objectives to significantly enrich our organizational knowledge. Through this endeavor, we learned the crucial importance of stakeholder engagement, the necessity of adaptability in the face of technical and operational challenges, and the value of data-driven decision-making. It underscored the need for comprehensive training to ensure the successful adoption of new systems and highlighted the benefits of continuous reflection and improvement. These insights have not only enhanced our project management and problem-solving capabilities but also fortified our strategic approach towards future supply chain innovations, demonstrating the profound impact of integrating learning with execution in achieving operational excellence.
