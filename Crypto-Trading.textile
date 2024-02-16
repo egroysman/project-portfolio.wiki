@@ -1,5 +1,5 @@
 Project Overview
-In my role as the lead UX designer, I spearheaded the design of the CryptoTrade App, a platform aimed at demystifying cryptocurrency trading for users at various levels of expertise. My primary challenge was to design an intuitive interface that could simplify complex trading processes, thereby enhancing decision-making and user engagement across all three of FIS's banking cores.
+In my role as lead, I spearheaded the design, development and launch of a new CryptoTrade App, a platform aimed at demystifying cryptocurrency trading for users at various levels of expertise. My primary challenge was to design an intuitive interface that could simplify complex trading processes, thereby enhancing decision-making and user engagement across all three of FIS's banking cores.
 
 Objectives
 1. **Conduct Thorough User Research**: I led the initiative to gather and analyze user data to deeply understand the needs, behaviors, and challenges faced by crypto traders.
