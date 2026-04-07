@@ -1,66 +1,14 @@
-# Why Enterprise Data Models Fail
+# Federated Enterprise Data Model (In Progress)
 
-Most organizations don’t fail because they lack data.
+I am currently building a federated enterprise data model to solve a core issue in manufacturing organizations: data exists everywhere, but there is no shared model of the business.
 
-They fail because their data is fragmented, inconsistent, and modeled around systems instead of the business.
+This initiative brings siloed data from finance, supply chain, sales, procurement, and operations into a single Common Data Model (CDM).
 
-## Common Failure Points
+Data from each domain is:
+- integrated across systems  
+- cleansed and standardized  
+- aligned to common business entities and definitions  
 
-### 1. Siloed Data by Function
-Finance, supply chain, sales, and operations all operate on different data structures.
+The outcome is a unified, business-ready data layer that supports Business Performance Intelligence (BPI), enabling cross-functional analytics, consistent reporting, and future AI/ML use cases.
 
-The result:
-- inconsistent KPIs
-- duplicate logic
-- no cross-functional visibility
-
----
-
-### 2. One-Off Data Products
-Each new request creates:
-- a new dataset
-- a new pipeline
-- a new definition of the business
-
-Nothing is reusable.
-
----
-
-### 3. No Shared Semantic Layer
-There is no single definition of:
-- customer
-- product
-- revenue
-- margin
-
-Every team defines it differently.
-
----
-
-### 4. AI Without Foundation
-Organizations attempt AI/ML initiatives without a unified data model.
-
-The result:
-- inconsistent features
-- low trust in outputs
-- models that fail in production
-
----
-
-## The Real Problem
-
-The issue is not tooling.
-
-It’s the absence of a shared, federated business model.
-
----
-
-## The Shift
-
-Instead of building isolated data solutions,  
-organizations need a federated Common Data Model that:
-
-- standardizes core entities
-- aligns cross-functional data
-- enables reuse across use cases
-- supports both analytics and AI
+The focus is not just data consolidation — it is creating a reusable, enterprise-wide model of the business.
